@@ -1,108 +1,270 @@
-<div align="center">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS // BRUTAL_SYSTEM</title>
+  <style>
+    :root {
+      --bg: #f4f0ea;
+      --fg: #0a0a0a;
+      --accent-yellow: #ffea00;
+      --accent-blue: #0044ff;
+      --accent-pink: #ff0055;
+      --accent-green: #00ff66;
+      --border-width: 3px;
+      --shadow-offset: 6px;
+      --font-mono: "Courier New", Courier, monospace;
+      --font-sans: "Arial Black", Gadget, sans-serif;
+    }
 
-  <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:30363D&height=200&section=header&text=NexusMM114&fontSize=42&fontColor=58A6FF&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:30363D&height=200&section=header&text=NexusMM114&fontSize=42&fontColor=58A6FF&animation=fadeIn)" width="100%" alt="Header Banner" />
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-  <a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-    <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Full+Stack+%26+Systems+Builder;Modern+UI%2C+Glassmorphism+%26+CSS;Custom+Bots+%26+Community+Architecture;Passionate+Open-Source+Explorer](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Full+Stack+%26+Systems+Builder;Modern+UI%2C+Glassmorphism+%26+CSS;Custom+Bots+%26+Community+Architecture;Passionate+Open-Source+Explorer)" alt="Typing SVG" />
-  </a>
+    body {
+      background-color: var(--bg);
+      color: var(--fg);
+      font-family: var(--font-mono);
+      padding: 24px;
+      line-height: 1.5;
+    }
 
-  <p align="center">
-    <a href="[https://github.com/NexusMM114?tab=repositories](https://github.com/NexusMM114?tab=repositories)">
-      <img src="[https://img.shields.io/github/followers/NexusMM114?label=Followers&style=for-the-badge&color=21262D&labelColor=0D1117&logo=github&logoColor=white](https://img.shields.io/github/followers/NexusMM114?label=Followers&style=for-the-badge&color=21262D&labelColor=0D1117&logo=github&logoColor=white)" />
-    </a>
-    <a href="[https://github.com/NexusMM114](https://github.com/NexusMM114)">
-      <img src="[https://img.shields.io/github/stars/NexusMM114?label=Total%20Stars&style=for-the-badge&color=21262D&labelColor=0D1117&logo=apachespark&logoColor=F1E05A](https://img.shields.io/github/stars/NexusMM114?label=Total%20Stars&style=for-the-badge&color=21262D&labelColor=0D1117&logo=apachespark&logoColor=F1E05A)" />
-    </a>
-  </p>
+    /* TYPOGRAPHY */
+    h1, h2, h3 {
+      font-family: var(--font-sans);
+      text-transform: uppercase;
+      letter-spacing: -1px;
+    }
 
-</div>
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      line-height: 0.95;
+    }
 
----
+    h2 {
+      font-size: 1.5rem;
+      background: var(--fg);
+      color: var(--bg);
+      display: inline-block;
+      padding: 4px 8px;
+      margin-bottom: 16px;
+    }
 
-### ⚡ About Me
+    /* UTILITY / BRUTALIST CONTAINERS */
+    .brutal-box {
+      background: #ffffff;
+      border: var(--border-width) solid var(--fg);
+      box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--fg);
+      padding: 24px;
+      margin-bottom: 24px;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
 
-> **Handle:** NexusMM114  
-> **Focus:** Building robust systems, creative interfaces & automated bots  
-> **Mission:** Developing responsive tools and high-performance server networks  
-> **Philosophy:** Dark mode first, clean architectures, optimal performance  
+    .brutal-box.dark {
+      background: var(--fg);
+      color: var(--bg);
+      box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--accent-pink);
+    }
 
----
+    /* HEADER */
+    .header-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      background: var(--accent-yellow);
+      border: var(--border-width) solid var(--fg);
+      box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--fg);
+      padding: 16px 24px;
+      margin-bottom: 24px;
+    }
 
-### 🛠️ Tech Stack & Arsenal
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: bold;
+      background: var(--accent-green);
+      border: 2px solid var(--fg);
+      padding: 4px 10px;
+    }
 
-<div align="center">
-  <img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)" />
-  <img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)" />
-  <br />
-  <img src="[https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)" />
-  <img src="[https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)" />
-</div>
+    .status-dot {
+      width: 10px;
+      height: 10px;
+      background: var(--fg);
+    }
 
----
+    /* GRID SYSTEM */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-bottom: 24px;
+    }
 
-### 🚀 Projects & Deployments
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      margin-bottom: 24px;
+    }
 
-* **Community System Infrastructure** `🟢 Active`
-  * Scalable network architecture, configuration pipelines, and server backends.
-  * *Tech:* `Java` `YAML` `Docker`
+    /* BUTTONS */
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      color: var(--fg);
+      background: var(--accent-pink);
+      border: var(--border-width) solid var(--fg);
+      padding: 12px 20px;
+      box-shadow: 4px 4px 0 var(--fg);
+      cursor: pointer;
+      font-weight: bold;
+      transition: all 0.1s ease;
+    }
 
-* **Automation & Ticket Bot** `🟢 Maintained`
-  * Ticket management workflows, interactive buttons, and staff verification.
-  * *Tech:* `Discord.js` `Node.js`
+    .btn:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--fg);
+    }
 
-* **Modern UI & Design Kit** `🚀 Live`
-  * Dark-mode interface elements with clean glass styling and translucent layouts.
-  * *Tech:* `HTML5` `CSS3` `Glassmorphism`
+    .btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0 var(--fg);
+    }
 
-* **API & Webhook Services** `🛠️ In Progress`
-  * Backend routing handlers and event integration endpoints.
-  * *Tech:* `TypeScript` `Express`
+    .btn-secondary {
+      background: #ffffff;
+    }
 
----
+    .btn-blue {
+      background: var(--accent-blue);
+      color: #ffffff;
+    }
 
-### 📊 Stats & Telemetry
+    /* INTERACTIVE INPUTS */
+    .brutal-input {
+      width: 100%;
+      padding: 12px;
+      font-family: var(--font-mono);
+      font-size: 1rem;
+      border: var(--border-width) solid var(--fg);
+      background: #ffffff;
+      outline: none;
+      box-shadow: 3px 3px 0 var(--fg);
+      margin-top: 8px;
+      margin-bottom: 16px;
+    }
 
-<div align="center">
-  <img src="[https://github-readme-stats.vercel.app/api?username=NexusMM114&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF](https://github-readme-stats.vercel.app/api?username=NexusMM114&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF)" width="48%" />
-  <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=NexusMM114&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=NexusMM114&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9)" width="48%" />
-</div>
+    .brutal-input:focus {
+      background: var(--accent-yellow);
+    }
 
-<br />
+    /* MONOSPACE CODE / TERMINAL VIEW */
+    .terminal {
+      background: #000000;
+      color: var(--accent-green);
+      padding: 16px;
+      font-size: 0.85rem;
+      border: var(--border-width) solid var(--fg);
+      overflow-x: auto;
+    }
 
-<div align="center">
-  <img src="[https://github-readme-streak-stats.herokuapp.com/?user=NexusMM114&theme=tokyonight&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E](https://github-readme-streak-stats.herokuapp.com/?user=NexusMM114&theme=tokyonight&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E)" width="96%" />
-</div>
+    /* FOOTER */
+    footer {
+      border-top: var(--border-width) solid var(--fg);
+      padding: 16px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
 
----
+  <!-- HEADER -->
+  <header class="header-bar">
+    <div>
+      <h1>NEXUS // SYS_01</h1>
+    </div>
+    <div class="status-badge">
+      <div class="status-dot"></div>
+      SYS.ONLINE [PROD]
+    </div>
+  </header>
 
-### 🏆 Achievements
+  <!-- MAIN DASHBOARD -->
+  <main>
+    <div class="grid-2">
+      <!-- CORE METRICS PANEL -->
+      <section class="brutal-box">
+        <h2>01 / TELEMETRY</h2>
+        <p style="margin-bottom: 16px; font-weight: bold;">SYSTEM METRICS & OPERATIONAL FEED</p>
+        <div class="terminal">
+          &gt; UPTIME: 99.98%<br />
+          &gt; CPU_LOAD: 12.4% [STABLE]<br />
+          &gt; MEMORY: 3.2GB / 16.0GB<br />
+          &gt; ROUTING: ALL PACKETS VERIFIED
+        </div>
+        <div style="margin-top: 16px; display: flex; gap: 12px;">
+          <button class="btn btn-blue">RELOAD LOGS</button>
+          <button class="btn btn-secondary">KILL PROC</button>
+        </div>
+      </section>
 
-<div align="center">
-  <img src="[https://github-profile-trophy.vercel.app/?username=NexusMM114&theme=monokai&no-frame=true&no-bg=true&margin-w=4](https://github-profile-trophy.vercel.app/?username=NexusMM114&theme=monokai&no-frame=true&no-bg=true&margin-w=4)" />
-</div>
+      <!-- ACTION DISPATCH -->
+      <section class="brutal-box dark">
+        <h2 style="background: var(--accent-pink); color: #fff;">02 / DISPATCH</h2>
+        <p style="margin-bottom: 12px;">TRIGGER AUTOMATION HOOKS</p>
+        
+        <label style="font-size: 0.8rem; text-transform: uppercase; color: #aaa;">Target Endpoint</label>
+        <input class="brutal-input" type="text" value="https://api.nexus.sys/v1/webhook" />
 
----
+        <label style="font-size: 0.8rem; text-transform: uppercase; color: #aaa;">Command Payload</label>
+        <input class="brutal-input" type="text" value="EXECUTE_SYNC --force" />
 
-### 🌐 Connect
+        <button class="btn" style="width: 100%;">SEND PAYLOAD →</button>
+      </section>
+    </div>
 
-<div align="center">
-  <a href="[https://discord.com](https://discord.com)">
-    <img src="[https://img.shields.io/badge/Discord-Chat-5865F2?style=flat-square&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-Chat-5865F2?style=flat-square&logo=discord&logoColor=white)" />
-  </a>
-  <a href="[https://github.com/NexusMM114](https://github.com/NexusMM114)">
-    <img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)" />
-  </a>
-</div>
+    <!-- CARDS / MODULES -->
+    <div class="grid-3">
+      <div class="brutal-box" style="background: #eef3ff;">
+        <h3>DATABASE</h3>
+        <p style="margin: 12px 0; font-size: 0.9rem;">Relational state store with real-time replication.</p>
+        <span class="btn btn-secondary" style="font-size: 0.75rem; padding: 6px 12px;">ACTIVE</span>
+      </div>
 
-<br />
+      <div class="brutal-box" style="background: #fff0f5;">
+        <h3>BOT RUNTIME</h3>
+        <p style="margin: 12px 0; font-size: 0.9rem;">Discord automated ticket routing & moderation engine.</p>
+        <span class="btn btn-secondary" style="font-size: 0.75rem; padding: 6px 12px;">SYNCED</span>
+      </div>
 
-<div align="center">
-  <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:30363D&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:30363D&height=100&section=footer)" width="100%" />
-</div>
+      <div class="brutal-box" style="background: #f0fff4;">
+        <h3>SECURITY</h3>
+        <p style="margin: 12px 0; font-size: 0.9rem;">Token authentication and strict access controls.</p>
+        <span class="btn btn-secondary" style="font-size: 0.75rem; padding: 6px 12px;">SECURE</span>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>RAW_BRUTALISM // 2026</span>
+    <span>STATUS: DEPLOYED</span>
+  </footer>
+
+</body>
+</html>
